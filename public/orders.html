@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Orders | BMS</title>
+  <link rel="stylesheet" href="orders.css" />
+   <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Orders</h1>
+
+    <div class="top-bar">
+      <input type="text" placeholder="Search orders..." class="search-box" />
+      <button class="button-primary">+ New Order</button>
+    </div>
+
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>Customer</th>
+          <th>Date</th>
+          <th>Total</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#1001</td>
+          <td>Ali Yılmaz</td>
+          <td>2025-06-13</td>
+          <td>₺1,499</td>
+          <td><span class="status in-progress">In Progress</span></td>
+        </tr>
+        <tr>
+          <td>#1002</td>
+          <td>Ayşe Demir</td>
+          <td>2025-06-12</td>
+          <td>₺2,299</td>
+          <td><span class="status completed">Completed</span></td>
+        </tr>
+        <tr>
+          <td>#1003</td>
+          <td>Mehmet Kılıç</td>
+          <td>2025-06-10</td>
+          <td>₺899</td>
+          <td><span class="status canceled">Canceled</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

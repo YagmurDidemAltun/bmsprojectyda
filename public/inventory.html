@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inventory | BMS</title>
+  <link rel="stylesheet" href="inventory.css" />
+   <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Inventory</h1>
+
+    <div class="top-bar">
+      <input type="text" placeholder="Search products..." class="search-box" />
+      <button class="button-primary">+ Add Product</button>
+    </div>
+
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Category</th>
+          <th>Stock</th>
+          <th>Price</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>AirPods</td>
+          <td>Electronics</td>
+          <td>15</td>
+          <td>₺4,299</td>
+          <td><span class="status in-stock">In Stock</span></td>
+        </tr>
+        <tr>
+          <td>Notebook</td>
+          <td>Stationery</td>
+          <td>3</td>
+          <td>₺29</td>
+          <td><span class="status low-stock">Low Stock</span></td>
+        </tr>
+        <tr>
+          <td>iPhone 14</td>
+          <td>Electronics</td>
+          <td>0</td>
+          <td>₺49,999</td>
+          <td><span class="status out-of-stock">Out of Stock</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
+
